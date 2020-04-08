@@ -13,8 +13,10 @@ Submit ticket to reset password <br>
 https://docs.microfocus.com/itom/SMAX:2020.02/Home
 
 **Then I tried to find SMAX SuiteKit in the SMAX GitHub repository** <br>
+Couldn't get to the SMAX repository from the CSA repository
 https://github.houston.softwaregrp.net/csa/
 
+This is the artifactory location of the SuiteKits
 https://shcartifactory.swinfra.net/artifactory/itom-mvn-sma-release/com/mf/sma-rnd/suite-kit
 
 If so, we will grab the latest (v11.1.*)
