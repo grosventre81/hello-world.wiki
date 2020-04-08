@@ -15,3 +15,12 @@ https://docs.microfocus.com/itom/SMAX:2020.02/Home
 **Then I tried to find SMAX SuiteKit in the SMAX GitHub repository** <br>
 https://github.houston.softwaregrp.net/csa/
 
+https://shcartifactory.swinfra.net/artifactory/itom-mvn-sma-release/com/mf/sma-rnd/suite-kit
+
+If so, we will grab the latest (v11.1.*)
+Then (assuming we pull V11.1.5) we will do:
+
+wget https://shcartifactory.swinfra.net/artifactory/itom-mvn-sma-release/com/mf/sma-rnd/suite-kit/v11.1.5/suite-kit-v11.1.5.tar.gz
+
+Then 'tar zxf suite-kit-v11.1.5.tar.gz' and follow the instructions on
+https://rndwiki.houston.softwaregrp.net/confluence/display/BRDC/Suite+Installation+Steps+for+SMAX
