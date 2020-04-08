@@ -1,6 +1,16 @@
-# Welcome to my hello-world wiki.
+Tried to access the Sacramento lab:
+https://ftcvc.ftc.hpeswlab.net/
 
-## This is where I will document my experience as I create an Enterprise Ready skeleton application.
+Had to reset my password:
+Submit ticket to reset password
+•  Access the URL:  https://us2-smax.saas.microfocus.com/saw/ess?TENANTID=734262997 
+•  Click INFRASTRUCTURE SERVICES 
+•  Select one of the Offerings. 
+•  Fill in necessary details. Please make sure you have
 
+Read the SMAX documentation
+https://docs.microfocus.com/itom/SMAX:2020.02/Home
 
+Then I tried to find SMAX SuiteKit in the SMAX GitHub repository
+https://github.houston.softwaregrp.net/csa/
 
