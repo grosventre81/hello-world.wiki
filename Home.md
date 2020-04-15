@@ -21,7 +21,7 @@ search ftc.hpeswlab.net <br>
 nameserver 16.78.112.230 <br>
 nameserver 16.77.0.40
 
-**Edit hostname in /etc/sysconfig/network
+**Edit hostname in /etc/sysconfig/network**
 
 **Edit  /etc/sysconfig/network-scripts/ifcfg-ens192** <br>
 PROXY_METHOD=none <br>
