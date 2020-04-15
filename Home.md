@@ -50,7 +50,7 @@ NM_CONTROLED=yes <br>
 ::1         localhost localhost.localdomain localhost6 localhost6.localdomain6 <br>
 
 **Read the SMAX documentation** <br>
-https://docs.microfocus.com/itom/SMAX:2020.02/Home
+https://docs.microfocus.com/itom/SMAX:2020.05/Home
 
 **Then I tried to find SMAX SuiteKit in the SMAX GitHub repository** <br>
 Couldn't get to the SMAX repository from the CSA repository
