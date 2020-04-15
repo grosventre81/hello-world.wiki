@@ -67,5 +67,5 @@ wget https://shcartifactory.swinfra.net/artifactory/itom-mvn-sma-release/com/mf/
 Then 'tar zxf suite-kit-v11.1.6.tar.gz' and follow the instructions on
 https://rndwiki.houston.softwaregrp.net/confluence/display/BRDC/Suite+Installation+Steps+for+SMAX
 
-
+https://btpartifactory.swinfra.net/artifactory/itom-buildoutput/cdf-daily-build/2020.05
 
