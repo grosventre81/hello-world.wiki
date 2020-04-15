@@ -21,28 +21,28 @@ nameserver 16.77.0.40
 
 **Edit hostname in /etc/sysconfig/network
 
-**Edit  /etc/sysconfig/network-scripts/ifcfg-ens192 <br>
-PROXY_METHOD=none
-BROWSER_ONLY=no
-BOOTPROTO=dhcp
-DEFROUTE=yes
-IPV4_FAILURE_FATAL=no
-IPV6INIT=yes
-IPV6_AUTOCONF=yes
-IPV6_DEFROUTE=yes
-IPV6_FAILURE_FATAL=no
-IPV6_ADDR_GEN_MODE=stable-privacy
-NAME=ens192
-UUID=1865056b-ffda-4a5e-9d7e-b1a4dd2f01ce
-DEVICE=ens192
-ONBOOT=yes
-DHCP_HOSTNAME=mauchmaster1
-HOSTNAME=mauchmaster1
-NM_CONTROLED=yes
+**Edit  /etc/sysconfig/network-scripts/ifcfg-ens192** <br>
+PROXY_METHOD=none <br>
+BROWSER_ONLY=no <br>
+BOOTPROTO=dhcp <br>
+DEFROUTE=yes <br>
+IPV4_FAILURE_FATAL=no <br>
+IPV6INIT=yes <br>
+IPV6_AUTOCONF=yes <br>
+IPV6_DEFROUTE=yes <br>
+IPV6_FAILURE_FATAL=no <br>
+IPV6_ADDR_GEN_MODE=stable-privacy <br>
+NAME=ens192 <br>
+UUID=1865056b-ffda-4a5e-9d7e-b1a4dd2f01ce <br>
+DEVICE=ens192 <br>
+ONBOOT=yes <br>
+DHCP_HOSTNAME=mauchmaster1 <br>
+HOSTNAME=mauchmaster1 <br>
+NM_CONTROLED=yes <br>
 
-**Edit /etc/hosts
-127.0.0.1   localhost localhost.localdomain localhost4 localhost4.localdomain4
-::1         localhost localhost.localdomain localhost6 localhost6.localdomain6
+**Edit /etc/hosts** <br>
+127.0.0.1   localhost localhost.localdomain localhost4 localhost4.localdomain4 <br>
+::1         localhost localhost.localdomain localhost6 localhost6.localdomain6 <br>
 
 **Read the SMAX documentation** <br>
 https://docs.microfocus.com/itom/SMAX:2020.02/Home
