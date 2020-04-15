@@ -60,7 +60,7 @@ https://github.houston.softwaregrp.net/csa/
 https://shcartifactory.swinfra.net/artifactory/itom-mvn-sma-release/com/mf/sma-rnd/suite-kit
 
 If so, we will grab the latest (v11.1.*)
-Then (assuming we pull V11.1.5) we will do:
+Then (assuming we pull V11.1.6) we will do:
 
 wget https://shcartifactory.swinfra.net/artifactory/itom-mvn-sma-release/com/mf/sma-rnd/suite-kit/v11.1.6/suite-kit-v11.1.6.tar.gz
 
