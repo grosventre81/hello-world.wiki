@@ -1,5 +1,7 @@
 **Tried to access the Sacramento lab:** <br>
-https://ftcvc.ftc.hpeswlab.net/
+https://ftcvc.ftc.hpeswlab.net/ <br>
+mauch <br>
+3up <br>
 
 **Had to reset my password:** <br>
 Submit ticket to reset password <br>
@@ -10,7 +12,7 @@ Submit ticket to reset password <br>
 •  Fill in necessary details. Please make sure you have <br>
 
 **Change hostname with this script** <br>
-scp root@maui.ftc.hpeswlab.net:swiggity-swooggity-set-hostname-then-rebooty.sh .
+scp root@maui.ftc.hpeswlab.net:swiggity-swooggity-set-hostname-then-rebooty.sh . <br>
 2much2do
 
 **Edit /etc/resolv.conf** <br>
