@@ -72,3 +72,5 @@ https://rndwiki.houston.softwaregrp.net/confluence/display/BRDC/Suite+Installati
 **To get the latest CDF Build** <br>
 wget https://btpartifactory.swinfra.net/artifactory/itom-buildoutput/cdf-daily-build/2020.05/ITOM_Platform_Foundation_Standard_2020.05.0087.zip 
 
+**The latest ITSMA Meta file** <br>
+https://btpartifactory.swinfra.net/artifactory/itom-buildoutput/itom-suite-metadata/ITSMA/2020.05/stable/itsma-suite-metadata-2020.05-b16.tgz
