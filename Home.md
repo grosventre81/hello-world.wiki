@@ -56,7 +56,7 @@ https://docs.microfocus.com/itom/SMAX:2020.05/Home
 Couldn't get to the SMAX repository from the CSA repository
 https://github.houston.softwaregrp.net/csa/
 
-This is the artifactory location of the SuiteKits
+**This is the artifactory location of the SuiteKits** <br>
 https://shcartifactory.swinfra.net/artifactory/itom-mvn-sma-release/com/mf/sma-rnd/suite-kit
 
 If so, we will grab the latest (v11.1.*)
