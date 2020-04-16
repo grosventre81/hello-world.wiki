@@ -109,3 +109,8 @@ export https_proxy=https://web-proxy.houston.softwaregrp.net:8080 <br>
 **Command to upload images to local repository** <br>
 ./uploadimages.sh -u registry-admin -p '!QAZ2wsx3edc' <br>
 where, password is the CDF administrator password that you specified at the time of installing CDF. <br>
+
+**I changed this file to ftc.hpeswlab.net and appropraite name servers (above) to prevent /etc/resolv.conf problem after reboot** <br>
+more dhclient-ens192.conf <br>
+supersede domain-name "swinfra.net";
+supersede domain-name-servers 16.184.48.250,16.184.48.251;
