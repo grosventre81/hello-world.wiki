@@ -112,5 +112,19 @@ where, password is the CDF administrator password that you specified at the time
 
 **I changed this file to ftc.hpeswlab.net and appropraite name servers (above) to prevent /etc/resolv.conf problem after reboot** <br>
 more dhclient-ens192.conf <br>
-supersede domain-name "swinfra.net";
-supersede domain-name-servers 16.184.48.250,16.184.48.251;
+supersede domain-name "swinfra.net"; <br>
+supersede domain-name-servers 16.184.48.250,16.184.48.251; <br>
+
+**Made these changes to prevent the following error:** <br>
+kubectl get pods --namespace core <br>
+Unable to connect to the server: proxyconnect tcp: tls: first record does not look like a TLS handshake <br>
+<br>
+[root@mauchmaster1 profile.d]# more /etc/profile.d/proxy.sh <br>
+http_proxy=http://web-proxy.us.softwaregrp.net:8080 <br>
+https_proxy=http://web-proxy.us.softwaregrp.net:8080 <br>
+no_proxy=.swinfra.net,.hp.com,.softwaregrp.net,.hpeswlab.net,.hpecorp.net,.hpqcorp.net,.cluster.local,localhost,0.0.0.0 <br> <br>
+
+export http_proxy <br>
+export https_proxy <br>
+export no_proxy <br>
+
