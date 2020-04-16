@@ -54,7 +54,7 @@ NM_CONTROLED=yes <br>
 I think I need to reboot at this point, because I had copied the contents of <br>
 /etc/sysconfig/network-scripts/ifcfg-ens192 from mauchmaster2 <br>
 and the CDF install script gave me a "FQDN" error during precheck. <br>
-When I looked at    hostname -A    if reported:
+When I looked at    hostname -A    if reported: <br>
 mauchmaster2.ftc.hpeswlab.net  mauchmaster1  <br>
 After reboot,   hostname -A   correctly reported: <br>
 mauchmaster1.ftc.hpeswlab.net  mauchmaster1  <br>
