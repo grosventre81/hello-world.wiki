@@ -74,3 +74,13 @@ wget https://btpartifactory.swinfra.net/artifactory/itom-buildoutput/cdf-daily-b
 
 **The latest ITSMA Meta file** <br>
 wget https://btpartifactory.swinfra.net/artifactory/itom-buildoutput/itom-suite-metadata/ITSMA/2020.05/stable/itsma-suite-metadata-2020.05-b16.tgz
+
+**Putty Secure copy command to transfer offline-download file from Windows to Linux server** <br>
+pscp offline-download.zip root@mauchmaster1.ftc.hpeswlab.net:
+
+**Command to download images from repository** <br>
+./downloadimages.sh -r itom-docker.svsartifactory.swinfra.net:443 -u _hcm-pull -p Docker123! <br>
+
+**Command to upload images to local repository** <br>
+./uploadimages.sh -u registry-admin -p '!QAZ2wsx3edc' <br>
+where, password is teh CDF administrator password that you specified at the time of installing CDF. <br>
