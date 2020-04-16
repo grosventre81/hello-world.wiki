@@ -3,9 +3,6 @@ https://ftcvc.ftc.hpeswlab.net/ <br>
 mauch <br>
 3up <br>
 
-CSA_Private/CSA-DEV/mauch <br>
-Created this from CSA_Private Mark Smith <br>
-
 **Had to reset my password:** <br>
 Submit ticket to reset password <br>
 
@@ -13,6 +10,10 @@ Submit ticket to reset password <br>
 •  Click INFRASTRUCTURE SERVICES <br>
 •  Select one of the Offerings. <br>
 •  Fill in necessary details. Please make sure you have <br>
+
+**Created VMs from Templates** <br>
+CSA_Private/CSA-DEV/mauch <br>
+Created this from CSA_Private Mark Smith <br>
 
 **Change hostname with this script** <br>
 scp root@maui.ftc.hpeswlab.net:swiggity-swooggity-set-hostname-then-rebooty.sh . <br>
