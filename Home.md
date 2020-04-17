@@ -128,3 +128,117 @@ export http_proxy <br>
 export https_proxy <br>
 export no_proxy <br>
 
+**Here is the nfs.sh** <br>
+#!/bin/bash
+
+mkdir -p /var/vols/itom/core
+mkdir -p /var/vols/itom/db-single-vol
+mkdir -p /var/vols/itom/db-backup-vol
+mkdir -p /var/vols/itom/itom-logging-vol
+mkdir -p /var/vols/itom/itsma/core
+mkdir -p /var/vols/itom/itsma/db-backup-vol
+mkdir -p /var/vols/itom/itsma/itom-logging-vol
+mkdir -p /var/vols/itom/itsma/global-volume
+mkdir -p /var/vols/itom/itsma/db-volume
+mkdir -p /var/vols/itom/itsma/db-volume-1
+mkdir -p /var/vols/itom/itsma/db-volume-2
+mkdir -p /var/vols/itom/itsma/smartanalytics-volume
+mkdir -p /var/vols/itom/itsma/rabbitmq-infra-rabbitmq-0
+mkdir -p /var/vols/itom/itsma/rabbitmq-infra-rabbitmq-1
+mkdir -p /var/vols/itom/itsma/rabbitmq-infra-rabbitmq-2
+mkdir -p /var/vols/itom/itsma/itsma-smarta-sawarc-con-0
+mkdir -p /var/vols/itom/itsma/itsma-smarta-sawarc-con-1
+mkdir -p /var/vols/itom/itsma/itsma-smarta-sawarc-con-a-0
+mkdir -p /var/vols/itom/itsma/itsma-smarta-sawarc-con-a-1
+mkdir -p /var/vols/itom/itsma/itsma-smarta-saw-con-0
+mkdir -p /var/vols/itom/itsma/itsma-smarta-saw-con-1
+mkdir -p /var/vols/itom/itsma/itsma-smarta-saw-con-2
+mkdir -p /var/vols/itom/itsma/itsma-smarta-saw-con-3
+mkdir -p /var/vols/itom/itsma/itsma-smarta-saw-con-4
+mkdir -p /var/vols/itom/itsma/itsma-smarta-saw-con-5
+mkdir -p /var/vols/itom/itsma/itsma-smarta-saw-con-a-0
+mkdir -p /var/vols/itom/itsma/itsma-smarta-saw-con-a-1
+mkdir -p /var/vols/itom/itsma/itsma-smarta-saw-con-a-2
+mkdir -p /var/vols/itom/itsma/itsma-smarta-saw-con-a-3
+mkdir -p /var/vols/itom/itsma/itsma-smarta-saw-con-a-4
+mkdir -p /var/vols/itom/itsma/itsma-smarta-saw-con-a-5
+mkdir -p /var/vols/itom/itsma/itsma-smarta-sawmeta-con-0
+mkdir -p /var/vols/itom/itsma/itsma-smarta-sawmeta-con-1
+mkdir -p /var/vols/itom/itsma/itsma-smarta-sawmeta-con-a-0
+mkdir -p /var/vols/itom/itsma/itsma-smarta-sawmeta-con-a-1
+
+chmod -R 755 /var/vols/itom/core
+chmod -R 755 /var/vols/itom/db-backup-vol
+chmod -R 755 /var/vols/itom/db-single-vol
+chmod -R 755 /var/vols/itom/itom-logging-vol
+chmod -R 755 /var/vols/itom/itsma/core
+chmod -R 755 /var/vols/itom/itsma/db-backup-vol
+chmod -R 755 /var/vols/itom/itsma/itom-logging-vol
+chmod -R 755 /var/vols/itom/itsma/global-volume
+chmod -R 755 /var/vols/itom/itsma/db-volume
+chmod -R 755 /var/vols/itom/itsma/db-volume-1
+chmod -R 755 /var/vols/itom/itsma/db-volume-2
+chmod -R 755 /var/vols/itom/itsma/smartanalytics-volume
+chmod -R 755 /var/vols/itom/itsma/rabbitmq-infra-rabbitmq-0
+chmod -R 755 /var/vols/itom/itsma/rabbitmq-infra-rabbitmq-1
+chmod -R 755 /var/vols/itom/itsma/rabbitmq-infra-rabbitmq-2
+chmod -R 755 /var/vols/itom/itsma/itsma-smarta-sawarc-con-0
+chmod -R 755 /var/vols/itom/itsma/itsma-smarta-sawarc-con-1
+chmod -R 755 /var/vols/itom/itsma/itsma-smarta-sawarc-con-a-0
+chmod -R 755 /var/vols/itom/itsma/itsma-smarta-sawarc-con-a-1
+chmod -R 755 /var/vols/itom/itsma/itsma-smarta-saw-con-0
+chmod -R 755 /var/vols/itom/itsma/itsma-smarta-saw-con-1
+chmod -R 755 /var/vols/itom/itsma/itsma-smarta-saw-con-2
+chmod -R 755 /var/vols/itom/itsma/itsma-smarta-saw-con-3
+chmod -R 755 /var/vols/itom/itsma/itsma-smarta-saw-con-4
+chmod -R 755 /var/vols/itom/itsma/itsma-smarta-saw-con-5
+chmod -R 755 /var/vols/itom/itsma/itsma-smarta-saw-con-a-0
+chmod -R 755 /var/vols/itom/itsma/itsma-smarta-saw-con-a-1
+chmod -R 755 /var/vols/itom/itsma/itsma-smarta-saw-con-a-2
+chmod -R 755 /var/vols/itom/itsma/itsma-smarta-saw-con-a-3
+chmod -R 755 /var/vols/itom/itsma/itsma-smarta-saw-con-a-4
+chmod -R 755 /var/vols/itom/itsma/itsma-smarta-saw-con-a-5
+chmod -R 755 /var/vols/itom/itsma/itsma-smarta-sawmeta-con-0
+chmod -R 755 /var/vols/itom/itsma/itsma-smarta-sawmeta-con-1
+chmod -R 755 /var/vols/itom/itsma/itsma-smarta-sawmeta-con-a-0
+chmod -R 755 /var/vols/itom/itsma/itsma-smarta-sawmeta-con-a-1
+
+groupadd -g 1999 itsma
+
+useradd -g 1999 -u 1999 itsma
+
+chown -R 1999:1999 /var/vols/itom/core
+chown -R 1999:1999 /var/vols/itom/db-backup-vol
+chown -R 1999:1999 /var/vols/itom/db-single-vol
+chown -R 1999:1999 /var/vols/itom/itom-logging-vol
+chown -R 1999:1999 /var/vols/itom/itsma/core
+chown -R 1999:1999 /var/vols/itom/itsma/db-backup-vol
+chown -R 1999:1999 /var/vols/itom/itsma/itom-logging-vol
+chown -R 1999:1999 /var/vols/itom/itsma/global-volume
+chown -R 1999:1999 /var/vols/itom/itsma/db-volume
+chown -R 1999:1999 /var/vols/itom/itsma/db-volume-1
+chown -R 1999:1999 /var/vols/itom/itsma/db-volume-2
+chown -R 1999:1999 /var/vols/itom/itsma/smartanalytics-volume
+chown -R 1999:1999 /var/vols/itom/itsma/rabbitmq-infra-rabbitmq-0
+chown -R 1999:1999 /var/vols/itom/itsma/rabbitmq-infra-rabbitmq-1
+chown -R 1999:1999 /var/vols/itom/itsma/rabbitmq-infra-rabbitmq-2
+chown -R 1999:1999 /var/vols/itom/itsma/itsma-smarta-sawarc-con-0
+chown -R 1999:1999 /var/vols/itom/itsma/itsma-smarta-sawarc-con-1
+chown -R 1999:1999 /var/vols/itom/itsma/itsma-smarta-sawarc-con-a-0
+chown -R 1999:1999 /var/vols/itom/itsma/itsma-smarta-sawarc-con-a-1
+chown -R 1999:1999 /var/vols/itom/itsma/itsma-smarta-saw-con-0
+chown -R 1999:1999 /var/vols/itom/itsma/itsma-smarta-saw-con-1
+chown -R 1999:1999 /var/vols/itom/itsma/itsma-smarta-saw-con-2
+chown -R 1999:1999 /var/vols/itom/itsma/itsma-smarta-saw-con-3
+chown -R 1999:1999 /var/vols/itom/itsma/itsma-smarta-saw-con-4
+chown -R 1999:1999 /var/vols/itom/itsma/itsma-smarta-saw-con-5
+chown -R 1999:1999 /var/vols/itom/itsma/itsma-smarta-saw-con-a-0
+chown -R 1999:1999 /var/vols/itom/itsma/itsma-smarta-saw-con-a-1
+chown -R 1999:1999 /var/vols/itom/itsma/itsma-smarta-saw-con-a-2
+chown -R 1999:1999 /var/vols/itom/itsma/itsma-smarta-saw-con-a-3
+chown -R 1999:1999 /var/vols/itom/itsma/itsma-smarta-saw-con-a-4
+chown -R 1999:1999 /var/vols/itom/itsma/itsma-smarta-saw-con-a-5
+chown -R 1999:1999 /var/vols/itom/itsma/itsma-smarta-sawmeta-con-0
+chown -R 1999:1999 /var/vols/itom/itsma/itsma-smarta-sawmeta-con-1
+chown -R 1999:1999 /var/vols/itom/itsma/itsma-smarta-sawmeta-con-a-0 <br>
+chown -R 1999:1999 /var/vols/itom/itsma/itsma-smarta-sawmeta-con-a-1 <br>
