@@ -42,8 +42,8 @@ NAME=ens192 <br>
 UUID=1865056b-ffda-4a5e-9d7e-b1a4dd2f01ce <br>
 DEVICE=ens192 <br>
 ONBOOT=yes <br>
-DHCP_HOSTNAME=mauchmaster1 <br>
-HOSTNAME=mauchmaster1 <br>
+DHCP_HOSTNAME=**mauchmaster1** <br>
+HOSTNAME=**mauchmaster1** <br>
 NM_CONTROLED=yes <br>
 
 **Edit /etc/hosts** <br>
