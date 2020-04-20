@@ -115,6 +115,10 @@ pscp offline-download.zip root@mauchmaster1.ftc.hpeswlab.net:
 ./uploadimages.sh -u registry-admin -p '!QAZ2wsx3edc' <br>
 where, password is the CDF administrator password that you specified at the time of installing CDF. <br>
 
+**File from Shanghai about how to install DND** <br>
+https://rndwiki.houston.softwaregrp.net/confluence/pages/viewpage.action?title=Configure+DND&spaceKey=adqc <br>
+
+
 **Here is the nfs.sh** <br>
 #!/bin/bash
 
