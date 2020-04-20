@@ -51,8 +51,8 @@ NM_CONTROLED=yes <br>
 ::1         localhost localhost.localdomain localhost6 localhost6.localdomain6 <br>
 
 **I changed /etc/dhclient-ens192.conf to the following values to prevent /etc/resolv.conf problem after reboot** <br>
-supersede domain-name "swinfra.net"; <br>
-supersede domain-name-servers 16.184.48.250,16.184.48.251; <br>
+supersede domain-name "ftc.hpeswlab.net"; <br>
+supersede domain-name-servers 16.78.112.230,16.77.0.40; <br>
 
 **Note* <br>
 I think I need to reboot at this point, because I had copied the contents of <br>
