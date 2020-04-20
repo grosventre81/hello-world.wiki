@@ -97,7 +97,7 @@ https://rndwiki.houston.softwaregrp.net/confluence/display/BRDC/Suite+Installati
 ./suitectl deploy -m mauchmaster2.ftc.hpeswlab.net -n "mauchworker1.ftc.hpeswlab.net mauchworker2.ftc.hpeswlab.net" --deployerregistry itom-docker.btpartifactory.swinfra.net/hpeswitomsandbox --cdfurl https://btpartifactory.swinfra.net/artifactory/itom-buildoutput/cdf-daily-build/2020.05/ITOM_Platform_Foundation_Standard_2020.05.0077.zip --suite-version "2020.05"  --dockerrepository itom-docker.btpartifactory.swinfra.net:443 --sudoeruser root --sudoerpassword 2the#moon
 
 **To get the latest CDF Build** <br>
-wget https://btpartifactory.swinfra.net/artifactory/itom-buildoutput/cdf-daily-build/2020.05/ITOM_Platform_Foundation_Standard_2020.05.0087.zip 
+wget https://btpartifactory.swinfra.net/artifactory/itom-buildoutput/cdf-daily-build/2020.05/ITOM_Platform_Foundation_Standard_2020.05.0089.zip 
 
 **The latest ITSMA Meta file** <br>
 wget https://btpartifactory.swinfra.net/artifactory/itom-buildoutput/itom-suite-metadata/ITSMA/2020.05/stable/itsma-suite-metadata-2020.05-b16.tgz
