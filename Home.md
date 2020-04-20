@@ -50,6 +50,10 @@ NM_CONTROLED=yes <br>
 127.0.0.1   localhost localhost.localdomain localhost4 localhost4.localdomain4 <br>
 ::1         localhost localhost.localdomain localhost6 localhost6.localdomain6 <br>
 
+**I changed /etc/dhclient-ens192.conf to the following values to prevent /etc/resolv.conf problem after reboot** <br>
+supersede domain-name "swinfra.net"; <br>
+supersede domain-name-servers 16.184.48.250,16.184.48.251; <br>
+
 **Note* <br>
 I think I need to reboot at this point, because I had copied the contents of <br>
 /etc/sysconfig/network-scripts/ifcfg-ens192 from mauchmaster2 <br>
@@ -109,11 +113,6 @@ export https_proxy=https://web-proxy.houston.softwaregrp.net:8080 <br>
 **Command to upload images to local repository** <br>
 ./uploadimages.sh -u registry-admin -p '!QAZ2wsx3edc' <br>
 where, password is the CDF administrator password that you specified at the time of installing CDF. <br>
-
-**I changed this file to ftc.hpeswlab.net and appropraite name servers (above) to prevent /etc/resolv.conf problem after reboot** <br>
-more dhclient-ens192.conf <br>
-supersede domain-name "swinfra.net"; <br>
-supersede domain-name-servers 16.184.48.250,16.184.48.251; <br>
 
 **Made these changes to prevent the following error:** <br>
 kubectl get pods --namespace core <br>
