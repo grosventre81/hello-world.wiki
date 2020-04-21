@@ -94,7 +94,7 @@ wget https://shcartifactory.swinfra.net/artifactory/itom-mvn-sma-release/com/mf/
 Then 'tar zxf suite-kit-v11.1.7.tar.gz' and follow the instructions on
 https://rndwiki.houston.softwaregrp.net/confluence/display/BRDC/Suite+Installation+Steps+for+SMAX
 
-./suitectl deploy -m mauchmaster.ftc.hpeswlab.net -n "mauchworker1.ftc.hpeswlab.net mauchworker2.ftc.hpeswlab.net" --deployerregistry itom-docker.btpartifactory.swinfra.net/hpeswitomsandbox --cdfurl https://btpartifactory.swinfra.net/artifactory/itom-buildoutput/cdf-daily-build/2020.05/ITOM_Platform_Foundation_Standard_2020.05.0077.zip --suite-version "2020.05"  --dockerrepository itom-docker.btpartifactory.swinfra.net:443 --sudoeruser root --sudoerpassword 2the#moon
+./suitectl deploy -m mauchmaster.ftc.hpeswlab.net -n "mauchworker1.ftc.hpeswlab.net mauchworker2.ftc.hpeswlab.net" --deployerregistry itom-docker.btpartifactory.swinfra.net/hpeswitomsandbox --cdfurl https://btpartifactory.swinfra.net/artifactory/itom-buildoutput/cdf-daily-build/2020.05/ITOM_Platform_Foundation_Standard_2020.05.0091.zip --suite-version "2020.05"  --dockerrepository itom-docker.btpartifactory.swinfra.net:443 --sudoeruser root --sudoerpassword 2the#moon
 
 **To get the latest CDF Build** <br>
 wget https://btpartifactory.swinfra.net/artifactory/itom-buildoutput/cdf-daily-build/2020.05/ITOM_Platform_Foundation_Standard_2020.05.0089.zip 
