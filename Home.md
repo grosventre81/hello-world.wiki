@@ -89,7 +89,7 @@ https://shcartifactory.swinfra.net/artifactory/itom-mvn-sma-release/com/mf/sma-r
 If so, we will grab the latest (v11.1.*)
 Then (assuming we pull V11.1.6) we will do:
 
-wget https://shcartifactory.swinfra.net/artifactory/itom-mvn-sma-release/com/mf/sma-rnd/suite-kit/v11.1.6/suite-kit-v11.1.6.tar.gz
+wget https://shcartifactory.swinfra.net/artifactory/itom-mvn-sma-release/com/mf/sma-rnd/suite-kit/v11.1.7/suite-kit-v11.1.7.tar.gz
 
 Then 'tar zxf suite-kit-v11.1.6.tar.gz' and follow the instructions on
 https://rndwiki.houston.softwaregrp.net/confluence/display/BRDC/Suite+Installation+Steps+for+SMAX
