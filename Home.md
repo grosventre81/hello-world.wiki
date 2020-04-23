@@ -235,3 +235,9 @@ chown -R 1999:1999 /var/vols/itom/itsma/itsma-smarta-sawmeta-con-0
 chown -R 1999:1999 /var/vols/itom/itsma/itsma-smarta-sawmeta-con-1
 chown -R 1999:1999 /var/vols/itom/itsma/itsma-smarta-sawmeta-con-a-0 <br>
 chown -R 1999:1999 /var/vols/itom/itsma/itsma-smarta-sawmeta-con-a-1 <br>
+
+kubectl get pod --all-namespaces|grep -v 1/1|grep -v 2/2|grep -v 3/3|grep -v 4/4|grep -v Completed <br>
+
+kubectl get pods --all-namespaces <br>
+
+
