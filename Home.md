@@ -1,10 +1,10 @@
 **To Install SuiteKit** <br>
-Provision 1 VM from FTCVC.hpeswlab.net_>CSA_Private->CSA Dev->mauch->TEMPLATEmauchSMAX. <br>
-On that VM execute, execute 'set-hostname-then-reboot newhostname' (root 2the#moon) <br>
-wget https://shcartifactory.swinfra.net/artifactory/itom-mvn-sma-release/com/mf/sma-rnd/suite-kit/v11.1.7/suite-kit-v11.1.7.tar.gz <br>
-tar zxf suite-kit-v11.1.7.tar.gz <br>
-yum install -y ansible <br>
-./suitectl deploy -m mauchmaster.ftc.hpeswlab.net -n "mauchworker1.ftc.hpeswlab.net mauchworker2.ftc.hpeswlab.net" --deployerregistry itom-docker.btpartifactory.swinfra.net/hpeswitomsandbox --cdfurl https://btpartifactory.swinfra.net/artifactory/itom-buildoutput/cdf-daily-build/2020.05/ITOM_Platform_Foundation_Standard_2020.05.0091.zip --suite-version "2020.05"  --dockerrepository itom-docker.btpartifactory.swinfra.net:443 --sudoeruser root --sudoerpassword 2the#moon <br>
+Provision 1 VM from FTCVC.hpeswlab.net_>CSA_Private->CSA Dev->mauch->TEMPLATEmauchSMAX. <br> <br>
+On that VM execute, execute 'set-hostname-then-reboot newhostname' (root 2the#moon) <br> <br>
+wget https://shcartifactory.swinfra.net/artifactory/itom-mvn-sma-release/com/mf/sma-rnd/suite-kit/v11.1.7/suite-kit-v11.1.7.tar.gz <br> <br>
+tar zxf suite-kit-v11.1.7.tar.gz <br> <br>
+yum install -y ansible <br> <br>
+./suitectl deploy -m newhostname.ftc.hpeswlab.net --deployerregistry itom-docker.btpartifactory.swinfra.net/hpeswitomsandbox --cdfurl https://btpartifactory.swinfra.net/artifactory/itom-buildoutput/cdf-daily-build/2020.05/ITOM_Platform_Foundation_Standard_2020.05.0091.zip --suite-version "2020.05"  --dockerrepository itom-docker.btpartifactory.swinfra.net:443 --sudoeruser root --sudoerpassword 2the#moon <br>
 
 
 
