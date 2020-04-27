@@ -1,9 +1,10 @@
 **To Install SuiteKit** <br>
-Provision 3 VMs from FTCVC.hpeswlab.net_>CSA_Private->CSA Dev->mauch->TEMPLATECentOS8 <br> <br>
-On those VMs execute, <br>
- execute 'set-hostname-then-reboot master1' (root 2the#moon) <br> 
- execute 'set-hostname-then-reboot worker1' (root 2the#moon) <br>
- execute 'set-hostname-then-reboot worker2' (root 2the#moon) <br>
+Provision 4 VMs from FTCVC.hpeswlab.net_>CSA_Private->CSA Dev->mauch->TEMPLATECentOS8 <br> <br>
+Log into those 4 VMs and, <br>
+ execute './set-hostname-then-reboot master1' (root 2the#moon) <br> 
+ execute './set-hostname-then-reboot worker1' (root 2the#moon) <br>
+ execute './set-hostname-then-reboot worker2' (root 2the#moon) <br>
+ execute './set-hostname-then-reboot worker3' (root 2the#moon) <br>
  
 wget https://shcartifactory.swinfra.net/artifactory/itom-mvn-sma-release/com/mf/sma-rnd/suite-kit/v11.1.8/suite-kit-v11.1.8.tar.gz <br> <br>
 tar zxf suite-kit-v11.1.8.tar.gz <br> <br>
