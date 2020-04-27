@@ -1,5 +1,5 @@
 **To Install SuiteKit** <br>
-Provision 3 VMs from FTCVC.hpeswlab.net_>CSA_Private->CSA Dev->mauch->TEMPLATEmauchSMAX. <br> <br>
+Provision 3 VMs from FTCVC.hpeswlab.net_>CSA_Private->CSA Dev->mauch->TEMPLATECentOS8 <br> <br>
 On those VMs execute, <br>
  execute 'set-hostname-then-reboot master1' (root 2the#moon) <br> 
  execute 'set-hostname-then-reboot worker1' (root 2the#moon) <br>
