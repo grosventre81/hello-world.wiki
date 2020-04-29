@@ -254,4 +254,29 @@ kubectl get pod --all-namespaces|grep -v 1/1|grep -v 2/2|grep -v 3/3|grep -v 4/4
 
 kubectl get pods --all-namespaces <br>
 
+​
 
+[4/22 7:43 PM] Shihai (George, CPE, CDF/IDM/ChatOps) Zhang
+
+We need update the deployment status in the suite-db. 
+
+
+​
+1.kubectl get pods -n core|grep suite-db  <br>
+
+2.kubectl exec -it <suite-db-pod-name>  -n core bash  <br>
+
+3.get_secret suitedb_user_password  <br>
+
+4.psql -h127.0.0.1 -Ucdfapiserver -d suitedb  <br>
+
+5.Input step 3 result,and press enter.  <br>
+
+6.Get deploymentUuid  <br>
+select *  from deployment;  <br>
+
+7. update the status to  <br>
+deployment_status='INSTALL_FINISHED';  <br>
+
+7.update the deployment status:  <br>
+Update deployment set deployment_status='INSTALL_FINISHED';  <br>
