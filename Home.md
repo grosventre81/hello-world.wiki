@@ -280,3 +280,6 @@ deployment_status='INSTALL_FINISHED';  <br>
 
 7.update the deployment status:  <br>
 Update deployment set deployment_status='INSTALL_FINISHED';  <br>
+
+**Links I've found helpful ** <br>
+https://www.tecmint.com/extend-and-reduce-lvms-in-linux/ <br>
