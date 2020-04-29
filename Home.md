@@ -128,7 +128,7 @@ pscp offline-download.zip root@mauchmaster1.ftc.hpeswlab.net:
 ./downloadimages.sh -r itom-docker.svsartifactory.swinfra.net:443 -u _hcm-pull -p Docker123! <br>
 
 **Command to upload images to local repository** <br>
-./uploadimages.sh -u registry-admin -p '!QAZ2wsx3edc' <br>
+./uploadimages.sh -u registry-admin -p '1Qaz2wsx,' <br>
 where, password is the CDF administrator password that you specified at the time of installing CDF. <br>
 
 **File from Shanghai about how to install DND** <br>
