@@ -119,7 +119,7 @@ wget https://btpartifactory.swinfra.net/artifactory/itom-buildoutput/cdf-daily-b
 wget https://btpartifactory.swinfra.net/artifactory/itom-buildoutput/itom-suite-metadata/ITSMA/2020.05/stable/itsma-suite-metadata-2020.05-b36.tgz
 
 **Install CDF command** <br>
- ./install -m /root/itsma-suite-metadata-2020.05-b26.tgz --nfs-server mauchm1.ftc.hpeswlab.net --nfs-folder /var/vols/itom/itsma/core <br>
+ ./install -m /root/itsma-suite-metadata-2020.05-b36.tgz --nfs-server mauchm1.ftc.hpeswlab.net --nfs-folder /var/vols/itom/itsma/core <br>
 
 **Putty Secure copy command to transfer offline-download file from Windows to Linux server** <br>
 pscp offline-download.zip root@mauchmaster1.ftc.hpeswlab.net:
