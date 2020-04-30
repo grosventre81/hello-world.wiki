@@ -283,3 +283,5 @@ Update deployment set deployment_status='INSTALL_FINISHED';  <br>
 
 **Links I've found helpful ** <br>
 https://www.tecmint.com/extend-and-reduce-lvms-in-linux/ <br>
+
+kubectl logs -n core idm-59ddd7c67b-v7fln -c idm <br>
