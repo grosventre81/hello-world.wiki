@@ -113,13 +113,13 @@ yum install -y ansible
 ./suitectl deploy -m mauchmaster.ftc.hpeswlab.net -n "mauchworker1.ftc.hpeswlab.net mauchworker2.ftc.hpeswlab.net" --deployerregistry itom-docker.btpartifactory.swinfra.net/hpeswitomsandbox --cdfurl https://btpartifactory.swinfra.net/artifactory/itom-buildoutput/cdf-daily-build/2020.05/ITOM_Platform_Foundation_Standard_2020.05.0091.zip --suite-version "2020.05"  --dockerrepository itom-docker.btpartifactory.swinfra.net:443 --sudoeruser root --sudoerpassword 2the#moon
 
 **To get the latest CDF Build** <br>
-wget https://btpartifactory.swinfra.net/artifactory/itom-buildoutput/cdf-daily-build/2020.05/ITOM_Platform_Foundation_Standard_2020.05.0095.zip 
+wget https://btpartifactory.swinfra.net/artifactory/itom-buildoutput/cdf-daily-build/2020.05/ITOM_Platform_Foundation_Standard_2020.05.0097.zip 
 
 **The latest ITSMA Meta file** <br>
-wget https://btpartifactory.swinfra.net/artifactory/itom-buildoutput/itom-suite-metadata/ITSMA/2020.05/stable/itsma-suite-metadata-2020.05-b35.tgz
+wget https://btpartifactory.swinfra.net/artifactory/itom-buildoutput/itom-suite-metadata/ITSMA/2020.05/stable/itsma-suite-metadata-2020.05-b36.tgz
 
 **Install CDF command** <br>
- ./install -m /root/itsma-suite-metadata-2020.05-b25.tgz --nfs-server mauchm1.ftc.hpeswlab.net --nfs-folder /var/vols/itom/itsma/core <br>
+ ./install -m /root/itsma-suite-metadata-2020.05-b26.tgz --nfs-server mauchm1.ftc.hpeswlab.net --nfs-folder /var/vols/itom/itsma/core <br>
 
 **Putty Secure copy command to transfer offline-download file from Windows to Linux server** <br>
 pscp offline-download.zip root@mauchmaster1.ftc.hpeswlab.net:
