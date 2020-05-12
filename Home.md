@@ -285,3 +285,5 @@ Update deployment set deployment_status='INSTALL_FINISHED';  <br>
 https://www.tecmint.com/extend-and-reduce-lvms-in-linux/ <br>
 
 kubectl logs -n core idm-59ddd7c67b-v7fln -c idm <br>
+
+kubectl get pods -n $(kubectl get ns | grep itsma | awk '{print $1}') | grep -v Completed | grep -v Running | grep -v Evicted | grep -v NAME.*READY.*STATUS <br>
