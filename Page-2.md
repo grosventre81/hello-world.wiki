@@ -6,8 +6,8 @@ Log into those 4 VMs and, <br>
  execute './set-hostname-then-reboot worker2' (root 2the#moon) <br>
  execute './set-hostname-then-reboot worker3' (root 2the#moon) <br>
  
-wget https://shcartifactory.swinfra.net/artifactory/itom-mvn-sma-release/com/mf/sma-rnd/suite-kit/v12.0.6/suite-kit-v11.1.9.tar.gz <br> <br>
-tar zxf suite-kit-v11.1.9.tar.gz <br> 
+wget https://shcartifactory.swinfra.net/artifactory/itom-mvn-sma-release/com/mf/sma-rnd/suite-kit/v12.0.6/suite-kit-v12.0.6.tar.gz <br> <br>
+tar zxf suite-kit-v12.0.6.tar.gz <br> 
 
 ./suitectl deploy -m master1.ftc.hpeswlab.net -n "worker1.ftc.hpeswlab.net worker2.ftc.hpeswlab.net worker3.ftc.hpeswlab.net" --deployerregistry itom-docker.btpartifactory.swinfra.net/hpeswitomsandbox --cdfurl https://btpartifactory.swinfra.net/artifactory/itom-buildoutput/cdf-daily-build/2020.05/ITOM_Platform_Foundation_Standard_2020.05.0097.zip --suite-version "2020.05"  --dockerrepository itom-docker.btpartifactory.swinfra.net:443 --sudoeruser root --sudoerpassword 2the#moon
 
